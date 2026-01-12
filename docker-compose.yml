@@ -1,0 +1,7 @@
+services:
+  smartload:
+    build: .
+    container_name: smartload_service
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
